@@ -54,4 +54,4 @@ I am a developer who loves building intelligent systems that solve real business
 <img src="https://img.shields.io/badge/TypeScript-333333?style=for-the-badge&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/TinaCMS-333333?style=for-the-badge&logo=tinacms&logoColor=white" />
 
-[![GitHub Stats](https://ssw-github-profile-stats.vercel.app/api?username=edkranz)](https://github.com/SSWConsulting/SSW.GitHub.Profile.Stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=edkranz&rank_icon=github&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=shadow_red)](https://github-stats-extended.vercel.app/api?username=edkranz&rank_icon=github&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=shadow_red)
