@@ -28,7 +28,7 @@
 I'm a developer who loves building intelligent systems that solve real business problems.
 
 - 🔭 **I'm currently working on:** Agentic AI platforms, LLM evaluation harnesses, and MCP servers and Claude Code plugins for SSW.
-- 🏆 **Recently:** Led development of [Beryl](https://www.austpayroll.com.au/news-and-resources/beryl-wins-at-the-2025-australian-ai-awards), the Australian Payroll Association's AI payroll assistant, which won AI Innovator (Accountancy Services) at the 2025 Australian AI Awards.
+- 🏆 **Recently:** Developer on [Beryl](https://www.austpayroll.com.au/news-and-resources/beryl-wins-at-the-2025-australian-ai-awards), the Australian Payroll Association's AI payroll assistant, which won AI Innovator (Accountancy Services) at the 2025 Australian AI Awards.
 - 🛠 **I build with:** .NET, Python, Azure, Microsoft Agent Framework, MCP, and React/Next.js. Rust and Swift on the side.
 - 🎓 **Education:** Bachelor of Advanced Computing (Software Development) @ USYD.
 - ⚡ **Fun facts:** When I'm not coding, I'm wrenching on motorcycles 🏍️, bouldering 🧗‍♂️, or woodworking 🪚.
