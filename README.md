@@ -49,8 +49,8 @@ I'm a developer who loves building intelligent systems that solve real business 
 | --- | --- |
 | [**oxide**](https://github.com/edkranz/oxide) | A super light text editor in Rust. Opens instantly, highlights code, formats on save. `brew install --cask edkranz/tap/oxide` |
 | [**launcher**](https://github.com/edkranz/launcher) | A small, fast macOS launcher: Rust core, Swift/AppKit shell, add-ons as scripts |
-| **Eddy** *(private, coming soon)* | My personal training app for strength, calisthenics and recovery. SwiftUI iOS app, Cloudflare Workers + D1 backend, and an MCP server so Claude plans my sessions from my real training data |
-| **WTFU** *(private, coming soon)* | Wake the f\*\*\* up! An iPhone alarm built on AlarmKit that keeps ringing until you scan a registered NFC tag, barcode or QR code |
+| [**Eddy**](https://github.com/edkranz/eddy) *(coming soon)* | My personal training app for strength, calisthenics and recovery. SwiftUI iOS app, Cloudflare Workers + D1 backend, and an MCP server so Claude plans my sessions from my real training data |
+| [**WTFU**](https://github.com/edkranz/wtfu) *(coming soon)* | Wake the f\*\*\* up! An iPhone alarm built on AlarmKit that keeps ringing until you scan a registered NFC tag, barcode or QR code |
 | [**intentblock**](https://github.com/edkranz/intentblock) | A browser extension that blocks distracting sites unless you arrived from a link elsewhere, then gives you a set budget of clicks before blocking again |
 | [**lime-strava-sync**](https://github.com/edkranz/lime-strava-sync) | Syncs Lime bike and scooter rides to Strava as mapped GPS activities, via Lime's reverse-engineered rider API |
 | [**savedyou20minutes**](https://github.com/edkranz/savedyou20minutes) | A browser extension that reads a YouTube video's transcript and tells you whether it's worth watching |
